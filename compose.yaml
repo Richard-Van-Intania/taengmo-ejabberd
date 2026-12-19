@@ -1,0 +1,33 @@
+services:
+  ejabberd:
+    image: ghcr.io/processone/ejabberd:latest
+    container_name: taengmo-ejabberd
+    hostname: ejabberd
+    restart: unless-stopped
+
+    environment:
+      EJABBERD_MACRO_HOST: localhost
+      EJABBERD_MACRO_ADMIN: admin@localhost
+      REGISTER_ADMIN_PASSWORD: ${EJABBERD_ADMIN_PASSWORD}
+
+    ports:
+      - "127.0.0.1:5222:5222"
+      - "127.0.0.1:5280:5280"
+      - "127.0.0.1:5443:5443"
+
+    volumes:
+      - ejabberd_database:/opt/ejabberd/database
+      - ejabberd_conf:/opt/ejabberd/conf
+      - ejabberd_logs:/opt/ejabberd/logs
+
+    healthcheck:
+      test: ["CMD", "ejabberdctl", "status"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+
+volumes:
+  ejabberd_database:
+  ejabberd_conf:
+  ejabberd_logs:

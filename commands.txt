@@ -1,0 +1,37 @@
+# Start
+docker compose up -d
+
+# Stop
+docker compose stop
+
+# Restart
+docker compose restart
+
+docker compose restart ejabberd
+
+# Stop and remove containers
+docker compose down
+
+docker compose down -v
+
+# Check connected users
+docker compose exec ejabberd ejabberdctl connected_users
+
+# Enter container
+docker compose exec ejabberd sh
+
+# Check ejabberd status
+docker compose exec ejabberd ejabberdctl status
+
+
+
+http://localhost:5280/admin/
+admin@localhost
+934df2e78e97c14e61594d518c56147941989c0bf47478694432ddb830df5451
+
+
+alice@localhost
+d6f318c6bea3237ce95ec81fbbbe2146f697c30cc03effbeefb923fa7f068bfe
+
+bob@localhost
+dc11f2c73f1ed622faa3760aec37e7f935ade568af842e4cc87026830a1fa308
