@@ -1,0 +1,5 @@
+<message from="bob@localhost/fluux-wq6drv" to="alice@localhost" type="chat"
+    xmlns="jabber:client" xml:lang="en">
+    <paused xmlns="http://jabber.org/protocol/chatstates"/>
+    <no-store xmlns="urn:xmpp:hints"/>
+</message>

@@ -1,0 +1,6 @@
+<presence xmlns="jabber:client">
+    <show>away</show>
+    <priority>50</priority>
+    <c node="https://fluux.io/web"
+        xmlns="http://jabber.org/protocol/caps" hash="sha-1" ver="QkvpdEbcKfURX8ORnccJmd/gGok="/>
+</presence>
