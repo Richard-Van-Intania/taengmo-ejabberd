@@ -1,5 +1,14 @@
-<message from="bob@localhost/fluux-wq6drv" to="alice@localhost" type="chat"
-    xmlns="jabber:client" xml:lang="en">
-    <paused xmlns="http://jabber.org/protocol/chatstates"/>
-    <no-store xmlns="urn:xmpp:hints"/>
+<message to="bob@localhost" type="chat" id="09e04a8a-dd97-4057-a565-5ef9c8011635"
+    xmlns="jabber:client">
+    <body>&gt; bob@localhost wrote:
+&gt; yyyy
+yesss</body>
+    <active xmlns="http://jabber.org/protocol/chatstates"/>
+    <reply to="bob@localhost" id="784546d1-01fd-45f1-8afc-fddfea175ec9"
+        xmlns="urn:xmpp:reply:0"/>
+    <fallback xmlns="urn:xmpp:fallback:0" for="urn:xmpp:reply:0">
+        <body end="30" start="0"/>
+    </fallback>
+    <origin-id id="09e04a8a-dd97-4057-a565-5ef9c8011635"
+        xmlns="urn:xmpp:sid:0"/>
 </message>
