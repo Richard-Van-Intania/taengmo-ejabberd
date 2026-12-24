@@ -1,14 +1,11 @@
-<message to="bob@localhost" type="chat" id="09e04a8a-dd97-4057-a565-5ef9c8011635"
-    xmlns="jabber:client">
-    <body>&gt; bob@localhost wrote:
-&gt; yyyy
-yesss</body>
+<message from="alice@localhost/fluux-w4v6sd" to="bob@localhost" type="chat" id="3f6b55b6-271e-4e9a-8b58-45aaacf3155a"
+    xmlns="jabber:client" xml:lang="en">
+    <body>uuuuuuu</body>
+    <archived id="1797855654622473"
+        xmlns="urn:xmpp:mam:tmp" by="bob@localhost"/>
     <active xmlns="http://jabber.org/protocol/chatstates"/>
-    <reply to="bob@localhost" id="784546d1-01fd-45f1-8afc-fddfea175ec9"
-        xmlns="urn:xmpp:reply:0"/>
-    <fallback xmlns="urn:xmpp:fallback:0" for="urn:xmpp:reply:0">
-        <body end="30" start="0"/>
-    </fallback>
-    <origin-id id="09e04a8a-dd97-4057-a565-5ef9c8011635"
+    <stanza-id id="1797855654622473"
+        xmlns="urn:xmpp:sid:0" by="bob@localhost"/>
+    <origin-id id="3f6b55b6-271e-4e9a-8b58-45aaacf3155a"
         xmlns="urn:xmpp:sid:0"/>
 </message>
