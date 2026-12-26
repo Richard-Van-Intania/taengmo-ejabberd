@@ -41,3 +41,18 @@ d6f318c6bea3237ce95ec81fbbbe2146f697c30cc03effbeefb923fa7f068bfe
 
 bob@localhost
 dc11f2c73f1ed622faa3760aec37e7f935ade568af842e4cc87026830a1fa308
+
+| Username | JID |
+|---|---|
+| charlie | charlie@localhost |
+| david | david@localhost |
+| emma | emma@localhost |
+| frank | frank@localhost |
+| grace | grace@localhost |
+| henry | henry@localhost |
+| ivy | ivy@localhost |
+| jack | jack@localhost |
+| kate | kate@localhost |
+| leo | leo@localhost |
+
+3c3a18dfa9fa00659fdb16404ef45447dbea6cb28f9e4cfcbd5d851db81100e2
